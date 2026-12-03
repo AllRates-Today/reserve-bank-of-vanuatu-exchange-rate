@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Reserve Bank of Vanuatu — 6 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-02 by Reserve Bank of Vanuatu — 6 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | VUV | reference | 79.91 |
-| EUR | VUV | reference | 131.53 |
-| GBP | VUV | reference | 157.57 |
-| JPY | VUV | reference | 0.757 |
-| NZD | VUV | reference | 65.61 |
-| USD | VUV | reference | 120.82 |
+| AUD | VUV | reference | 80.02 |
+| EUR | VUV | reference | 131.13 |
+| GBP | VUV | reference | 157.15 |
+| JPY | VUV | reference | 0.7507 |
+| NZD | VUV | reference | 65.45 |
+| USD | VUV | reference | 120.76 |
 
 </details>
 
